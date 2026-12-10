@@ -1,6 +1,6 @@
-# Camera Mount V11
+# Pan Tilt Camera Mount for Mars Rover
 
-A small pan/tilt camera mount built around two MG90S micro servos and a 6810-2RS thin-section bearing. The parts were modelled in SolidWorks and printed in plastic. This repo has the CAD source and the STL files for printing.
+A small pan/tilt camera mount for a Mars rover project, built around two MG90S micro servos and a 6810-2RS thin-section bearing. This is version 11 of the design. The parts were modelled in SolidWorks and printed in plastic. This repo has the CAD source and the STL files for printing.
 
 ## How it works
 
