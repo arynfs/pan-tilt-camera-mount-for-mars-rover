@@ -1,0 +1,8 @@
+# SolidWorks lock/temp files
+~$*
+*.SLDBAK
+*.swbak
+# zip duplicate of Cam_Mount_v11_stl/
+Cam_Mount_v11_stl.zip
+Thumbs.db
+desktop.ini
